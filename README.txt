@@ -1,4 +1,4 @@
-﻿File Search 0.13.2
+﻿File Search 0.13.3
 BenriApp    https://benriapp.com/    benriapp.com@gmail.com
 START-HERE.txt    導入と削除のご案内
 Windows 10 / 11 x64   •   .NET Framework 4.8   •   日本語 / English

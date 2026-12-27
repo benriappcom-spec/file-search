@@ -1,15 +1,19 @@
-# File Search 0.13.2
+# File Search 0.13.3
+
+**v0.13.3**　フォルダーの選択から検索までの流れと、索引の作成状況を確認しやすくしました。
+
+See which folders are being indexed and when you can start searching.
 
 **BenriApp** · Windows 10 / 11 (x64) · .NET Framework 4.8 · [日本語](#日本語) · [English](#english) · [利用条件 / License](LICENSE.txt)
 
-[公式サイト / Website](https://benriapp.com/) · [公式版をダウンロード / Download ZIP](https://benriapp.com/downloads/FileSearch-v0.13.2.zip) · [GitHub 上の同じ ZIP / Same ZIP on GitHub](https://github.com/benriappcom-spec/file-search/releases/download/v0.13.2/FileSearch-v0.13.2.zip)
+[公式サイト / Website](https://benriapp.com/) · [公式版をダウンロード / Download ZIP](https://benriapp.com/downloads/FileSearch-v0.13.3.zip) · [GitHub 上の同じ ZIP / Same ZIP on GitHub](https://github.com/benriappcom-spec/file-search/releases/download/v0.13.3/FileSearch-v0.13.3.zip)
 
 Windows実行ファイルは未署名です。 / The Windows executables are unsigned.
 
-**SHA-256** · `FileSearch-v0.13.2.zip`
+**SHA-256** · `FileSearch-v0.13.3.zip`
 
 ```text
-c2bb43d6d8105f9c9e738881c78764cb8fc4a63b6ca9badc2ef153104095b15f
+1d7fc9ebcb1c911f4554f013bb22add70380d49cc226781b9250c4acb804ed8e
 ```
 
 ## 日本語
@@ -20,7 +24,7 @@ c2bb43d6d8105f9c9e738881c78764cb8fc4a63b6ca9badc2ef153104095b15f
 
 ### サンプルで試す
 
-1. 上の `FileSearch-v0.13.2.zip` を保存し、書き込み可能な専用フォルダーにすべて展開します。`FileSearch.exe` を起動してください。
+1. 上の `FileSearch-v0.13.3.zip` を保存し、書き込み可能な専用フォルダーにすべて展開します。`FileSearch.exe` を起動してください。
 2. 「フォルダー登録・自動巡回」→「フォルダーを追加」で `Sample\営業部` を登録します。営業部の行を選び、「巡回開始」→ 本文の保存を有効にして「巡回を開始」を押します。
 3. 巡回が終わったら「検索」で営業部を選び、検索対象を「シート名」にして **支店** を検索します。`営業月報.xlsx` の「東京支店」と「大阪支店」が同じ行に表示されます。
 
@@ -50,7 +54,7 @@ Find a workbook by its Excel sheet names or saved cell values, or search the con
 
 ### Try the sample
 
-1. Download `FileSearch-v0.13.2.zip` above. Extract all files into a dedicated writable folder. Run `FileSearch.exe` and select **English** at the top right.
+1. Download `FileSearch-v0.13.3.zip` above. Extract all files into a dedicated writable folder. Run `FileSearch.exe` and select **English** at the top right.
 2. Under **Folders & schedules**, select **Add folders** and choose `Sample\営業部`. Select its row, click **Scan**, leave content indexing on and click **Start scan**.
 3. When the scan finishes, select the same folder on the **Search** tab. Choose **Sheet name** and paste **支店** into the search box. The result for `営業月報.xlsx` lists both matching sheets, 東京支店 and 大阪支店.
 
